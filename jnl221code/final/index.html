@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,76 +36,112 @@
 
     <!-- Headline -->
     <div class="story">
-      <h1 class="display-5 fw-bold">[Headline that states the finding]</h1>
-      <p class="lead">[One sentence on what readers will learn and why it matters.]</p>
-      <p class="credit">By Mikayla Gallias | [Month day, year]</p>
+      <h1 class="display-5 fw-bold">Nearly 9 in 10 Bronx residents live in a state-designated disadvantaged community. In Nassau and Suffolk counties it is about 1 in 6.</h1>
+      <p class="lead">A tract-by-tract look at New York's data shows where the burden falls, and why one score cannot explain it.</p>
+      <p class="credit">By Mikayla Gallias | December, 2026</p>
     </div>
 
     <!-- Main photo -->
     <div class="my-4">
-      <div class="chart-box">[Main photo goes here]</div>
-      <!-- When your photo is ready, delete the chart-box div above and use:
-      <img src="images/photo.jpg" alt="Describe the photo" class="img-fluid">
-      -->
-      <p class="credit mt-2">[Caption.] Photo: [Credit]</p>
+      <img src="images/pollution.jpeg" alt="Describe the photo" class="img-fluid">
+      <p class="credit mt-2">New York Pollution Photo: Adobe Stock Images</p>
     </div>
 
     <!-- Story -->
     <div class="story">
-      <p>[Opening paragraph. Start with a person, place or number that makes the issue real.]</p>
-      <p>[Second paragraph. What the data shows and why it matters.]</p>
-      <p>[Background paragraph from my outside research.]</p>
+      <p>In the Bronx, 283 of the borough's 339 census tracts carry the state's "disadvantaged community" label. That covers about 1.28 million people, or 89% of the county's residents, more than in any other county in New York.</p>
+      <p>The Bronx is the extreme, not the whole story. Statewide, 1,736 of 4,918 census tracts (35%) are designated, and about 7.0 million of the state's 19.6 million residents live in them. Roughly 4.1 million of those residents, close to 6 in 10, live in New York City. But the designation also reaches Montgomery County in the Mohawk Valley, Orleans County near Lake Ontario, and the Hudson Valley suburbs.</p>
+      <p>This piece uses the state's own tract-level data to answer three questions: where do people in designated communities live, why do places qualify, and what does the map look like up close? It is built around three visuals: a county map, a scatterplot, and an interactive story map.</p>
     </div>
 
     <!-- Chart 1 -->
     <div class="my-5">
-      <h3 class="h4 fw-bold">[Chart 1 headline]</h3>
-      <p>[One line describing what the chart shows.]</p>
+      <h3 class="h4 fw-bold">The map: a state of sharp contrasts</h3>
+      <p>Where New Yorkers live in disadvantaged communities. Color shows the share of each county's residents living in a designated tract.</p>
 
- <img src="images/dummy.png" alt="Describe what the picture shows" class="img-fluid">
-      <p class="credit mt-2">Source: [Where the data came from] | Chart: Mikayla Gallias</p>
+      <iframe title="Percent of People Living in Disadvantaged Communitites" aria-label="Choropleth map" id="datawrapper-chart-BBNER" src="https://datawrapper.dwcdn.net/BBNER/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="593" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+      <p class="credit mt-2">Source: <a href="https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data">data.ny.gov</a> | Chart: Mikayla Gallias</p>
     </div>
 
     <!-- Story -->
     <div class="story">
-      <h2 class="h3 fw-bold">[Subhead]</h2>
-      <p>[Explain what the chart above shows.]</p>
-      <p>[Introduce my live source with their name, title and organization.]</p>
-      <blockquote class="fs-4 fst-italic">"[Short quote or paraphrase from my live source.]"</blockquote>
-      <p class="credit">[Name], [Title], [Organization]</p>
+      <p>The map shades each county by the share of its residents who live in a designated tract, and the pattern is uneven. The darkest county is the Bronx, at 89%. Manhattan (New York County) follows at 45%, Brooklyn (Kings County) at 45%, and Queens at 36%. Staten Island (Richmond County) is lower, at 28%.</p>
+      <p>The lightest shades sit on Long Island and in the North Country. About 16% of residents in Nassau and Suffolk counties live in designated tracts. Eight counties have none: Essex, Hamilton, Lewis, Putnam, Saratoga, Schoharie, Schuyler and Wyoming.</p>
+      <p>We shaded by population share rather than by the number of designated tracts, because tract counts mostly track county size. Suffolk County has more designated tracts (43) than Montgomery County (12), yet only 16% of Suffolk residents live in one, against 67% in Montgomery. Hovering over a county in the interactive map shows its designated population and tract count.</p>
+
+      <h2 class="h3 fw-bold">It isn't only a city story</h2>
+      <p>New York City dominates the totals, but the map shows that disadvantage reaches well beyond it. Outside the five boroughs, the highest shares are in places many readers would not expect:</p>
+      <ul>
+        <li>Montgomery County: 67% of residents, with 12 of its 16 tracts designated.</li>
+        <li>Orleans County: 62% of residents.</li>
+        <li>Orange County: 53%, followed by Ulster (48%), Sullivan (46%) and Dutchess (44%) in the Hudson Valley.</li>
+        <li>Westchester County: 43%, close to the share in Manhattan and Brooklyn.</li>
+        <li>Niagara County: 42%, one of the highest in western New York.</li>
+      </ul>
+      <p>Setting matters too. Of the state's urban tracts, 48% are designated, compared with 26% of suburban tracts and 13% of rural ones. Rural counties have fewer designated tracts overall, but a few small counties, such as Montgomery and Orleans, stand out because a large share of their residents live in them.</p>
+      <p>For readers who live upstate, the point of the map is local: it lets you see whether your county looks more like the Bronx or more like Putnam, which has no designated tracts at all.</p>
+
+      <h2 class="h3 fw-bold">Two kinds of disadvantage</h2>
+      <p>The state scores every tract on two measures. A burden score captures environmental and climate exposure, such as pollution and flood risk. A vulnerability score captures who lives there: income, health outcomes and housing. Both feed into the designation.</p>
     </div>
 
     <!-- Chart 2 -->
     <div class="my-5">
-      <h3 class="h4 fw-bold">[Chart 2 headline]</h3>
-      <p>[One line describing what the chart shows.]</p>
-      <div class="chart-box">[Chart 2 goes here]</div>
-      <p class="credit mt-2">Source: [Where the data came from] | Chart: Mikayla Gallias</p>
+      <h3 class="h4 fw-bold">Burden versus vulnerability</h3>
+      <p>Each dot is one county, placed by its average burden score (across) and average vulnerability score (up).</p>
+
+      <iframe title="High Burden Doesn't Always Mean High Vulnerability" aria-label="Scatter Plot" id="datawrapper-chart-0B7cb" src="https://datawrapper.dwcdn.net/0B7cb/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="416" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+      <p class="credit mt-2">Source: <a href="https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data">data.ny.gov</a> | Chart: Mikayla Gallias</p>
+    </div>
+
+    <!-- Story -->
+    <div class="story">
+      <p>The scatterplot places each county by its average scores, and the dots do not line up along a diagonal. Across all tracts, the correlation between the two scores is weak, about 0.16. In practice, places can be burdened, vulnerable, or both.</p>
+      <p>The outliers show the difference:</p>
+      <ul>
+        <li>The Bronx is the clear top-right case for vulnerability, averaging 67.8 on the vulnerability score and 37.4 on burden.</li>
+        <li>Manhattan has the state's highest average burden (43.6), but only a middling vulnerability score (45.1). Its exposure is high, but its residents are not, on average, the most vulnerable.</li>
+        <li>Montgomery County has a modest burden (29.9) but a high vulnerability score (56.4). That is the profile of a place where the pressures come from poverty and health, not pollution.</li>
+        <li>Putnam and Saratoga sit near the bottom on vulnerability (about 32 and 33), and both have no designated tracts.</li>
+        <li>Hamilton County has the lowest burden in the state (12.9).</li>
+      </ul>
+      <p>Designated tracts separate from the rest mainly on vulnerability. On average, designated tracts score 63.0 on vulnerability, against 39.6 for the others, a gap of more than 23 points. On burden the gap is smaller, 36.8 against 30.7. That suggests the designation tracks who lives in a place more than what sits near it, though the data here cannot show how the state weights each factor.</p>
+
+      <h2 class="h3 fw-bold">A tour of six places</h2>
+      <p>County averages flatten differences inside a county. To see what the numbers mean on the ground, the interactive story map below visits five places, each chosen because it shows a different pattern from the map and the scatterplot.</p>
     </div>
 
     <!-- Chart 3 -->
     <div class="my-5">
-      <h3 class="h4 fw-bold">[Chart 3 headline]</h3>
-      <p>[One line describing what the chart shows.]</p>
-      <div class="chart-box">[Chart 3 goes here]</div>
-      <p class="credit mt-2">Source: [Where the data came from] | Chart: Mikayla Gallias</p>
+      <h3 class="h4 fw-bold">Interactive story map: five places across New York</h3>
+      <p>Click through the slides to visit each place.</p>
+
+      <iframe src="https://uploads.knightlab.com/storymapjs/8ed28ca5ac835db23d2d4e5bf67661a8/ny-disadvantaged-communities/index.html" frameborder="0" width="100%" height="800"></iframe>
+      <p class="credit mt-2">Source: <a href="https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data">data.ny.gov</a> | Story Map: Mikayla Gallias</p>
+    </div>
+
+    <!-- Story -->
+    <div class="story">
+      <p>The Bronx. The extreme case: 89% of residents, about 1.28 million people, live in designated tracts. It is high on both burden (37.4) and vulnerability (67.8).</p>
+      <p>Manhattan. The state's highest average burden score (43.6), but a moderate vulnerability score (45.1). It shows that the two scores measure different things.</p>
+      <p>Montgomery County. The upstate counterpoint: 67% of residents live in designated tracts, driven by vulnerability (56.4) rather than burden (29.9).</p>
+      <p>The Hudson Valley. Orange, Ulster and Dutchess counties, where 44% to 53% of residents live in designated tracts. It is a reminder that the label reaches commuter and exurban areas.</p>
+      <p>Long Island. The contrast: in Nassau and Suffolk about 16% of residents live in designated tracts, even though both counties are among the most populous in the state.</p>
     </div>
 
     <!-- Data -->
     <div class="story">
       <h2 class="h3 fw-bold">How I got the numbers</h2>
-      <p>[Where the data came from, what I cleaned, and any limits.]</p>
-      <p><a href="#">Read my data diary</a> | <a href="#">Download the data</a></p>
-    </div>
-
+      <p>Where the data came from, what I cleaned, and any limits.</p>
+<p><a href="https://docs.google.com/spreadsheets/d/1rcdDuBXA4sC4uv73IrBI9fWesye60uIDO7LVCZPo2xw/edit?usp=sharing">Read my data diary</a> | <a href="https://data.ny.gov/Energy-Environment/Final-Disadvantaged-Communities-DAC-2023/2e6c-s6fp/about_data">Download the data</a></p>
     <!-- Sources -->
     <div class="story mt-5">
       <h2 class="h3 fw-bold">Who I talked to</h2>
       <ul>
         <li>[Name], [Title], [Organization]</li>
-        <li>[Name], [Title], [Organization]</li>
+        
       </ul>
-      <p class="credit">Photos: [credits] | Charts made with Datawrapper</p>
+      <p class="credit">Photos: Adobe Stock  | Charts made with Datawrapper and Knight Lab </p>
     </div>
 
   </main>

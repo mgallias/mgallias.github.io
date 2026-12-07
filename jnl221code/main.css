@@ -1,14 +1,14 @@
 p{
-    color:aqua; 
+    color:#2B3A47; 
 }
 body{
-    background-color: coral;
+    background-color: #F6F8FA;
     margin-left: 35px;
     margin-right: 35px;}
 
 /* NAVBAR */
 .bg-teal {
-  background-color:aqua;(0, 255, 255);
+  background-color:#0B4F5C;
 }
 .nav-btn {
   color: #fff;
@@ -22,7 +22,7 @@ body{
 .nav-btn:hover,
 .nav-btn.active {
   background-color: #fff;
-  color: aqua;
+  color: #0B4F5C;
 }
 
 
@@ -37,6 +37,7 @@ body{
 h1, h2, h3, h4, h5, h6 {
   font-family: "BBH Bogle", sans-serif;
   font-weight: 400;
+  color: #12263A;
 }
 
 
@@ -64,7 +65,7 @@ p {
 }
 
 .chart-box {
-  background: #e6e8f0;
+  background: #E3EDF1;
   min-height: 300px;
   display: flex;
   align-items: center;
@@ -81,5 +82,5 @@ p {
 
 .credit {
   font-size: 0.85rem;
-  color: #555;
+  color: #5B6B77;
 }
